@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "smartphone",
+  "version": "${mod_version}",
+  "name": "SmartPhone",
+  "description": "An in-world phone for Minecraft Java Edition",
+  "license": "All Rights Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.minephone.fabric.FabricPhone"],
+    "client": ["dev.minephone.fabric.FabricPhoneClient"],
+    "voicechat": ["dev.minephone.voice.PhoneVoicePlugin"]
+  },
+  "mixins": ["smartphone.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "=1.20.1",
+    "java": ">=17",
+    "fabric-api": ">=0.92.6"
+  },
+  "recommends": { "voicechat": ">=1.20.1-2.4.32" }
+}

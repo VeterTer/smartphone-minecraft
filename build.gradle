@@ -1,0 +1,24 @@
+plugins {
+    id 'base'
+    id 'net.neoforged.moddev.legacyforge' version '2.0.151' apply false
+    id 'fabric-loom' version '1.10.5' apply false
+}
+
+allprojects {
+    group = 'dev.minephone'
+    version = rootProject.providers.gradleProperty('mod_version').get()
+    repositories {
+        mavenCentral()
+        maven { url = 'https://maven.maxhenkel.de/repository/public'; content { includeGroup('de.maxhenkel.voicechat') } }
+    }
+    tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+    tasks.withType(AbstractArchiveTask).configureEach {
+        preserveFileTimestamps = false
+        reproducibleFileOrder = true
+    }
+}
+
+subprojects.each { child ->
+    tasks.named('check') { dependsOn "${child.path}:check" }
+    if (child.name != 'common') tasks.named('assemble') { dependsOn "${child.path}:assemble" }
+}

@@ -1,0 +1,30 @@
+modLoader="javafml"
+loaderVersion="[47,48)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="smartphone"
+version="${mod_version}"
+displayName="SmartPhone"
+description="An in-world phone for Minecraft Java Edition"
+
+[[dependencies.smartphone]]
+modId="forge"
+mandatory=true
+versionRange="[47.1.106,48)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.smartphone]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.smartphone]]
+modId="voicechat"
+mandatory=false
+versionRange="[1.20.1-2.4.32,)"
+ordering="AFTER"
+side="BOTH"

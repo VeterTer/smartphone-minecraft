@@ -1,0 +1,17 @@
+java { toolchain.languageVersion = JavaLanguageVersion.of(17) }
+base { archivesName = "smartphone-${project.name}-1.20.1" }
+def shared = rootProject.project(':common').layout.projectDirectory
+sourceSets.main {
+    java.srcDir(shared.dir('src/main/java'))
+    java.srcDir(shared.dir('src/game/java'))
+    resources.srcDir(shared.dir('src/main/resources'))
+}
+dependencies {
+    compileOnly "de.maxhenkel.voicechat:voicechat-api:${providers.gradleProperty('voicechat_api_version').get()}"
+}
+tasks.named('processResources', ProcessResources) {
+    inputs.property('modVersion',project.version)
+    filesMatching(['META-INF/mods.toml','fabric.mod.json']) {
+        expand(mod_version:project.version.toString())
+    }
+}

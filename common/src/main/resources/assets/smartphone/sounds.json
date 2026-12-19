@@ -1,0 +1,72 @@
+{
+  "open": {
+    "sounds": [
+      "smartphone:open"
+    ]
+  },
+  "lock": {
+    "sounds": [
+      "smartphone:lock"
+    ]
+  },
+  "unlock": {
+    "sounds": [
+      "smartphone:unlock"
+    ]
+  },
+  "tap": {
+    "sounds": [
+      "smartphone:tap"
+    ]
+  },
+  "send": {
+    "sounds": [
+      "smartphone:send"
+    ]
+  },
+  "message": {
+    "sounds": [
+      "smartphone:message"
+    ]
+  },
+  "ring_0": {
+    "sounds": [
+      "smartphone:ring_0"
+    ]
+  },
+  "ring_1": {
+    "sounds": [
+      "smartphone:ring_1"
+    ]
+  },
+  "ring_2": {
+    "sounds": [
+      "smartphone:ring_2"
+    ]
+  },
+  "ringback": {
+    "sounds": [
+      "smartphone:ringback"
+    ]
+  },
+  "ended": {
+    "sounds": [
+      "smartphone:ended"
+    ]
+  },
+  "busy": {
+    "sounds": [
+      "smartphone:busy"
+    ]
+  },
+  "shutter": {
+    "sounds": [
+      "smartphone:shutter"
+    ]
+  },
+  "speaker": {
+    "sounds": [
+      "smartphone:speaker"
+    ]
+  }
+}

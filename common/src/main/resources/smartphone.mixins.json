@@ -1,0 +1,26 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.minephone.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "smartphone.refmap.json",
+  "client": [
+    "PhoneCameraMixin",
+    "PhoneCameraSurfaceMixin",
+    "PhoneFirstPersonMixin",
+    "PhonePlayerRendererMixin",
+    "PhoneArmPoseMixin",
+    "PhoneHideHeldMixin",
+    "PhoneRenderTargetAccess",
+    "PhoneSelfieCameraMixin",
+    "PhoneSelfieVisibilityMixin",
+    "PhoneKeyPriority",
+    "PhoneMovementKeyAccess",
+    "PhoneCallInputMixin",
+    "PhoneCameraMouseMixin",
+    "PhoneCameraFocusMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

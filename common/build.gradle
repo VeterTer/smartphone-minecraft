@@ -1,0 +1,10 @@
+plugins { id 'java-library' }
+java { toolchain.languageVersion = JavaLanguageVersion.of(17) }
+dependencies {
+    implementation 'com.google.code.gson:gson:2.10.1'
+    compileOnly "de.maxhenkel.voicechat:voicechat-api:2.4.11"
+    testImplementation "de.maxhenkel.voicechat:voicechat-api:2.4.11"
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.11.4'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher:1.11.4'
+}
+tasks.named('test') { useJUnitPlatform() }
